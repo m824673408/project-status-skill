@@ -1,0 +1,18 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <script src="app.js"></script>
+</head>
+<body>
+    <h1>Dashboard</h1>
+    <div id="data"></div>
+    <button id="refresh">Refresh</button>
+    <script>
+        fetch("/api/data").then(r => r.json()).then(d => {
+            document.getElementById("data").innerText = JSON.stringify(d);
+        });
+    </script>
+</body>
+</html>

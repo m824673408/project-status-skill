@@ -1,0 +1,15 @@
+﻿# General
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+*.bak
+
+# IDE
+.idea/
+.vscode/
+*.sublime-*
+
+# OS
+Desktop.ini

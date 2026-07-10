@@ -1,0 +1,4 @@
+﻿order_id,sku,allocated_qty,status
+1001,A001,10,fulfilled
+1002,A001,5,fulfilled
+1003,B002,0,backorder
